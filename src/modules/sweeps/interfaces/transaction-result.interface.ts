@@ -36,7 +36,8 @@ export interface TransactionResult {
    * Always set, so `false` positively means "not fee-bumped" instead of
    * "nobody populated this".
    *
-   * Verified for #710 (duplicate of the already-resolved #649, fixed in PR #781).
+   * Verified for #710 and #1176 (duplicate of the already-resolved #649, fixed in PR #781).
+   * `feeBump` is always present, so fee-bumped results are distinguishable for audit.
    */
   feeBump: boolean;
 

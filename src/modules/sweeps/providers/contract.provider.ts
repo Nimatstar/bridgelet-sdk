@@ -297,6 +297,8 @@ export class ContractProvider implements OnModuleInit {
    * contract does not have (#648).
    *
    * Verified for #709 (duplicate of the already-resolved #648, fixed in PR #781).
+   * Verified for #1175: the version is read from config and never returns the
+   * hardcoded literal '0.1.0'.
    */
   public getContractInfo(contractId: string): {
     contractId: string;
